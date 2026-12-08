@@ -3,7 +3,6 @@
 This class diagram describes the primary VMEA data structures and their relationships, including memo metadata, export state records, configuration enums (StrEnum-based), and LLM/transcription result models.
 
 ```mermaid
-%%{init: {'theme': 'base'}}%%
 classDiagram
     class MemoPair {
         +Path audio_path
@@ -113,17 +112,5 @@ classDiagram
     VMEAConfig --> AudioExportMode : uses
     VMEAConfig --> TranscriptSource : uses
     VMEAConfig --> ConflictResolution : uses
-    CleanupResult --|> CascadeCleanupResult : cascade extends
 
-    style MemoPair fill:#dbeafe,stroke:#3b82f6
-    style MemoMetadata fill:#dbeafe,stroke:#3b82f6
-    style MemoState fill:#f1f5f9,stroke:#64748b
-    style StateStore fill:#f1f5f9,stroke:#64748b
-    style VMEAConfig fill:#f1f5f9,stroke:#64748b
-    style AudioExportMode fill:#f1f5f9,stroke:#64748b
-    style TranscriptSource fill:#f1f5f9,stroke:#64748b
-    style ConflictResolution fill:#f1f5f9,stroke:#64748b
-    style CleanupResult fill:#ede9fe,stroke:#8b5cf6
-    style CascadeCleanupResult fill:#ede9fe,stroke:#8b5cf6
-    style DomainResult fill:#ede9fe,stroke:#8b5cf6
 ```
